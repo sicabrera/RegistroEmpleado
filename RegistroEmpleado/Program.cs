@@ -16,6 +16,35 @@ void agregarEmpleado(int pos)
     Console.ResetColor();
 }
 
+int menu()
+{
+    Console.Write("1. Agregar \n2. Mostrar \n3. Eliminar \n4. Salir \nDigite su opcion: ");
+    int op = int.Parse(Console.ReadLine());
+    return op;
+}
+
+int main()
+
+{
+    int op = 0; int i = 0;
+    do
+    {
+        Console.WriteLine($"Registro #{i + 1}");
+        op = menu();
+        switch (op)
+        {
+            case 1:
+                agregarEmpleado(i++);
+                break;
+
+
+        }
+    } while (op != 4);
+
+    return 0;
+}
+
+main();
 struct Empleado
 {
     public string nombres;
